@@ -20,4 +20,13 @@
 
 <br />
 
+### 02 / Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atharav001/Atharav001/contribution-snake-assets/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Atharav001/Atharav001/contribution-snake-assets/snake.svg" width="100%" alt="Animated snake eating squares from Atharav’s GitHub contribution calendar" />
+</picture>
+
+<br />
+
 <sub>Python · PyTorch · React · Swift · Docker &nbsp;&nbsp; / &nbsp;&nbsp; Building, measuring, refining.</sub>
