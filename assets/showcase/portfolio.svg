@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="151" viewBox="0 0 960 151">
+  <defs>
+    <clipPath id="panel"><rect x="0" y="0" width="960" height="151" rx="22"/></clipPath>
+    <radialGradient id="light" cx="87%" cy="17%" r="80%">
+      <stop stop-color="#cf8d79" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#cf8d79" stop-opacity="0"/>
+    </radialGradient>
+    
+  </defs>
+  <style>
+    
+    .signal { stroke-dasharray: 17 240; animation: travel 3.6s linear infinite; }
+    @keyframes travel { to { stroke-dashoffset: -257; } }
+    
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#panel)">
+    <rect x="0" y="0" width="960" height="151" fill="#1c152c" rx="0" />
+    <rect x="0" y="0" width="960" height="151" fill="url(#light)" rx="0" />
+    <circle cx="44" cy="37" r="4" fill="#ffce8a" /><text x="58" y="42" fill="#ffce8a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" >ATHARAV001.VERCEL.APP</text><text x="38" y="83" fill="#f8f9ff" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="36" font-weight="740" letter-spacing="-1">Visit my portfolio</text><text x="40" y="117" fill="#c1c8df" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="20" font-weight="400" >Project case studies, demos, and experiments</text><rect x="592" y="17" width="269" height="118" fill="#31234a" rx="13" stroke="#a585d6" stroke-opacity=".72"/><rect x="600" y="37" width="253" height="90" fill="#150f24" rx="7" /><circle cx="607" cy="27" r="2.8" fill="#ff927e" /><circle cx="617" cy="27" r="2.8" fill="#ffd087" /><circle cx="627" cy="27" r="2.8" fill="#95f0c0" /><path d="M615 69 C654 50,658 105,701 77.0 S744 70,833 67" fill="none" stroke="#c39cff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/><path d="M615 69 C654 50,658 105,701 77.0 S744 70,833 67" fill="none" stroke="#c39cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="animation-delay:-0.00s"/><path d="M615 76 C654 57,658 98,701 80.5 S744 77,833 74" fill="none" stroke="#89e5ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/><path d="M615 76 C654 57,658 98,701 80.5 S744 77,833 74" fill="none" stroke="#89e5ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="animation-delay:-0.43s"/><path d="M615 83 C654 64,658 91,701 84.0 S744 84,833 81" fill="none" stroke="#ffaf87" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/><path d="M615 83 C654 64,658 91,701 84.0 S744 84,833 81" fill="none" stroke="#ffaf87" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="animation-delay:-0.86s"/><path d="M615 90 C654 71,658 84,701 87.5 S744 91,833 88" fill="none" stroke="#f9db93" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/><path d="M615 90 C654 71,658 84,701 87.5 S744 91,833 88" fill="none" stroke="#f9db93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="animation-delay:-1.29s"/><path d="M615 97 C654 78,658 77,701 91.0 S744 98,833 95" fill="none" stroke="#7eefcc" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".65"/><path d="M615 97 C654 78,658 77,701 91.0 S744 98,833 95" fill="none" stroke="#7eefcc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="signal" style="animation-delay:-1.72s"/><ellipse cx="734" cy="82" rx="12" ry="31" transform="rotate(-18 734 82)" fill="none" stroke="#efe2ff" stroke-width="2"/><rect x="885" y="53" width="43" height="43" fill="#ffce8a" rx="12" /><path d="M901 79l11 -11m-9 0h9v9" fill="none" stroke="#29162b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <rect x="1" y="1" width="958" height="149" fill="none" rx="21" stroke="#cf8d79" stroke-opacity=".36"/>
+</svg>

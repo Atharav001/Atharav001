@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286">
+  <defs>
+    <clipPath id="panel"><rect x="0" y="0" width="960" height="286" rx="22"/></clipPath>
+    <radialGradient id="light" cx="87%" cy="17%" r="80%">
+      <stop stop-color="#9a62ff" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#9a62ff" stop-opacity="0"/>
+    </radialGradient>
+    
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop offset=".17" stop-color="#121024" stop-opacity="0"/>
+      <stop offset="1" stop-color="#121024" stop-opacity=".95"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    
+    .blind { animation: lift 4.8s ease-in-out infinite; }
+    @keyframes lift { 0%,100% { transform:translateY(24px); } 50% { transform:translateY(-14px); } }
+    
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#panel)">
+    <rect x="0" y="0" width="960" height="286" fill="#121024" rx="0" />
+    <rect x="0" y="0" width="960" height="286" fill="url(#light)" rx="0" />
+    <g class="blind" style="animation-delay:-0.00s"><rect x="558" y="95" width="25" height="260" fill="#ff786b" rx="12" /><rect x="560" y="102" width="7" height="230" fill="#ffffff" rx="3" opacity=".22"/></g>
+    <g class="blind" style="animation-delay:-0.23s"><rect x="591" y="74" width="25" height="260" fill="#ffb05a" rx="12" /><rect x="593" y="81" width="7" height="230" fill="#ffffff" rx="3" opacity=".22"/></g>
+    <g class="blind" style="animation-delay:-0.46s"><rect x="624" y="55" width="25" height="260" fill="#ffdd7d" rx="12" /><rect x="626" y="62" width="7" height="230" fill="#ffffff" rx="3" opacity=".22"/></g>
+    <g class="blind" style="animation-delay:-0.69s"><rect x="657" y="41" width="25" height="260" fill="#aff582" rx="12" /><rect x="659" y="48" width="7" height="230" fill="#ffffff" rx="3" opacity=".22"/></g>
+    <g class="blind" style="animation-delay:-0.92s"><rect x="690" y="34" width="25" height="260" fill="#5df0be" rx="12" /><rect x="692" y="41" width="7" height="230" fill="#ffffff" rx="3" opacity=".22"/></g>
+    <g class="blind" style="animation-delay:-1.15s"><rect x="723" y="34" width="25" height="260" fill="#54e9f1" rx="12" /><rect x="725" y="41" width="7" height="230" fill="#ffffff" rx="3" opacity=".22"/></g>
+    <g class="blind" style="animation-delay:-1.38s"><rect x="756" y="41" width="25" height="260" fill="#68adff" rx="12" /><rect x="758" y="48" width="7" height="230" fill="#ffffff" rx="3" opacity=".22"/></g>
+    <g class="blind" style="animation-delay:-1.61s"><rect x="789" y="55" width="25" height="260" fill="#a796ff" rx="12" /><rect x="791" y="62" width="7" height="230" fill="#ffffff" rx="3" opacity=".22"/></g>
+    <g class="blind" style="animation-delay:-1.84s"><rect x="822" y="74" width="25" height="260" fill="#ea8bff" rx="12" /><rect x="824" y="81" width="7" height="230" fill="#ffffff" rx="3" opacity=".22"/></g>
+    <g class="blind" style="animation-delay:-2.07s"><rect x="855" y="95" width="25" height="260" fill="#ff84bf" rx="12" /><rect x="857" y="102" width="7" height="230" fill="#ffffff" rx="3" opacity=".22"/></g><rect x="535" y="0" width="425" height="290" fill="url(#fade)" rx="0" /><path d="M40 223H508" fill="none" stroke="#37304f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><circle cx="45" cy="47" r="5" fill="#70efbb" /><text x="60" y="52" fill="#a8f3dc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" >@ATHARAV001</text><text x="40" y="125" fill="#f8f9ff" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="63" font-weight="760" letter-spacing="-2.5">Atharav Narang</text><text x="43" y="169" fill="#c1c8df" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="500" >I build AI systems and measure</text><text x="43" y="199" fill="#c1c8df" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="500" >whether they actually work.</text><text x="43" y="255" fill="#b9aaf9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" >COMPUTER SCIENCE  /  MIT BENGALURU</text>
+  </g>
+  <rect x="1" y="1" width="958" height="284" fill="none" rx="21" stroke="#9a62ff" stroke-opacity=".36"/>
+</svg>
