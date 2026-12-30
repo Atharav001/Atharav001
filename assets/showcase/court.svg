@@ -9,8 +9,18 @@
   </defs>
   <style>
     
-    .ball { offset-path:path("M72 59Q192 -15 311 49"); offset-anchor:center; animation:rally 2.4s ease-in-out infinite alternate; }
-    @keyframes rally { to { offset-distance:100%; } }
+    .ball { animation: rally 2.4s linear infinite alternate; }
+    @keyframes rally {
+      0% { transform: translate(0, 0); }
+      12.5% { transform: translate(30px, -16px); }
+      25% { transform: translate(60px, -28px); }
+      37.5% { transform: translate(90px, -36px); }
+      50% { transform: translate(120px, -40px); }
+      62.5% { transform: translate(150px, -39px); }
+      75% { transform: translate(179px, -33px); }
+      87.5% { transform: translate(209px, -24px); }
+      100% { transform: translate(239px, -10px); }
+    }
     
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
