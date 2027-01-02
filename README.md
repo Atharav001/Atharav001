@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/showcase/compact-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/showcase/compact.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/showcase/intro-dark.svg">
   <img src="./assets/showcase/intro.svg" width="100%" alt="Atharav Narang. I build and evaluate AI systems. Computer Science at MIT Bengaluru.">
 </picture>
@@ -7,15 +9,15 @@
 
 ### Selected projects
 
-<a href="https://github.com/Atharav001/RAG-Agentic-Deep-Research"><img src="./assets/showcase/research.svg" width="26" align="middle" alt=""> &nbsp; <strong>Agentic Deep Research</strong></a> &nbsp; Searches papers and cites the evidence.
+<a href="https://github.com/Atharav001/RAG-Agentic-Deep-Research"><img src="./assets/showcase/research.svg" width="35" align="middle" alt=""><strong>Agentic Deep Research</strong></a> &nbsp; Searches papers and cites the evidence.
 
-<a href="https://github.com/Atharav001/whatsapp-message-notification-router"><img src="./assets/showcase/router.svg" width="26" align="middle" alt=""> &nbsp; <strong>WhatsApp Router</strong></a> &nbsp; Sorts messages into alerts, digests, or silence.
+<a href="https://github.com/Atharav001/whatsapp-message-notification-router"><img src="./assets/showcase/router.svg" width="35" align="middle" alt=""><strong>WhatsApp Router</strong></a> &nbsp; Decides which messages need an alert.
 
-<a href="https://github.com/Atharav001/Two-Step-Debiased-MultiModal-Pipeline"><img src="./assets/showcase/pipeline.svg" width="26" align="middle" alt=""> &nbsp; <strong>Two-Step Multimodal</strong></a> &nbsp; Reviews photos before assessing damage claims.
+<a href="https://github.com/Atharav001/Two-Step-Debiased-MultiModal-Pipeline"><img src="./assets/showcase/pipeline.svg" width="35" align="middle" alt=""><strong>Two-Step Multimodal</strong></a> &nbsp; Reviews photos before assessing damage claims.
 
-<a href="https://github.com/Atharav001/CourtSence-tennis-analysis"><img src="./assets/showcase/court.svg" width="26" align="middle" alt=""> &nbsp; <strong>CourtSence</strong></a> &nbsp; Tracks players and ball paths in tennis footage.
+<a href="https://github.com/Atharav001/CourtSence-tennis-analysis"><img src="./assets/showcase/court.svg" width="35" align="middle" alt=""><strong>CourtSence</strong></a> &nbsp; Tracks players and ball paths in tennis footage.
 
-<a href="https://github.com/Atharav001/Loopinn"><img src="./assets/showcase/loopinn.svg" width="26" align="middle" alt=""> &nbsp; <strong>Loopinn</strong></a> &nbsp; Plans tasks offline from the macOS menu bar.
+<a href="https://github.com/Atharav001/Loopinn"><img src="./assets/showcase/loopinn.svg" width="35" align="middle" alt=""><strong>Loopinn</strong></a> &nbsp; An offline task planner for the macOS menu bar.
 
 [All repositories ↗](https://github.com/Atharav001?tab=repositories)
 
