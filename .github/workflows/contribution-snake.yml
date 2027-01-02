@@ -5,19 +5,36 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/contribution-snake.yml']
+    paths:
+      - .github/workflows/contribution-snake.yml
+      - scripts/contribution_board.py
 permissions:
   contents: write
+concurrency:
+  group: contribution-snake
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk/svg-only@v3
+      - uses: actions/checkout@v4
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+          persist-credentials: false
+      - name: Draw the contribution board
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { weekday contributionLevel } }
+                  }
+                }
+              }
+            }' --jq '.data.user.contributionsCollection.contributionCalendar.weeks' |
+            python3 scripts/contribution_board.py
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: contribution-snake-assets

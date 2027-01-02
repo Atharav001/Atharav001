@@ -1,33 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="470" height="233" viewBox="0 0 470 233">
-  <defs>
-    <clipPath id="panel"><rect x="0" y="0" width="470" height="233" rx="22"/></clipPath>
-    <radialGradient id="light" cx="87%" cy="17%" r="80%">
-      <stop stop-color="#d9fb9e" stop-opacity=".29"/>
-      <stop offset="1" stop-color="#d9fb9e" stop-opacity="0"/>
-    </radialGradient>
-    
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
   <style>
-    
-    .ball { animation: rally 2.4s linear infinite alternate; }
-    @keyframes rally {
-      0% { transform: translate(0, 0); }
-      12.5% { transform: translate(30px, -16px); }
-      25% { transform: translate(60px, -28px); }
-      37.5% { transform: translate(90px, -36px); }
-      50% { transform: translate(120px, -40px); }
-      62.5% { transform: translate(150px, -39px); }
-      75% { transform: translate(179px, -33px); }
-      87.5% { transform: translate(209px, -24px); }
-      100% { transform: translate(239px, -10px); }
-    }
-    
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    circle { animation: rally 3s linear infinite alternate }
+    @keyframes rally { 25% { transform: translate(5px,-8px) } 50% { transform: translate(10px,-10px) } 75% { transform:translate(15px,-8px) } to { transform:translate(20px,0) } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
   </style>
-  <g clip-path="url(#panel)">
-    <rect x="0" y="0" width="470" height="233" fill="#182a21" rx="0" />
-    <rect x="0" y="0" width="470" height="233" fill="url(#light)" rx="0" />
-    <text x="31" y="39" fill="#d9fb9e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="720" >COMPUTER VISION  /  PYTHON</text><rect x="409" y="18" width="35" height="35" fill="#ffffff" rx="10" opacity=".10"/><path d="M421 41l11 -11m-9 0h9v9" fill="none" stroke="#d9fb9e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(36 63)"><rect x="0" y="8" width="384" height="79" fill="#1b4932" rx="9" /><rect x="19" y="18" width="346" height="59" fill="none" rx="0" stroke="#ceffb0" stroke-width="1"/><path d="M192 18v59m-84-50h168v41H108zm0 20h168M19 27h346M19 68h346" fill="none" stroke="#ceffb0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".82"/><path d="M72 59Q192 -15 311 49" fill="none" stroke="#fff29b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/><circle cx="61" cy="68" r="5" fill="#e5fcbd" /><circle cx="327" cy="31" r="5" fill="#e5fcbd" /><circle cx="72" cy="59" r="5.5" fill="#fff29b" class="ball"/></g><text x="30" y="177" fill="#f8f9ff" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="31" font-weight="750" letter-spacing="-.9">CourtSence</text><text x="32" y="202" fill="#c1c8df" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="400" >Tracks players and the ball, then maps</text><text x="32" y="223" fill="#c1c8df" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="400" >the rally onto a mini court.</text>
+  <g fill="none" stroke="#808d9a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="3" y="7" width="26" height="18" rx="2"/>
+    <path d="M16 7v18M3 11h26M3 21h26"/>
+    <circle cx="6" cy="18" r="2.7" stroke="none" fill="#2aad91"/>
   </g>
-  <rect x="1" y="1" width="468" height="231" fill="none" rx="21" stroke="#d9fb9e" stroke-opacity=".36"/>
 </svg>

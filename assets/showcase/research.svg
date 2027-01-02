@@ -1,23 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="239" viewBox="0 0 960 239">
-  <defs>
-    <clipPath id="panel"><rect x="0" y="0" width="960" height="239" rx="22"/></clipPath>
-    <radialGradient id="light" cx="87%" cy="17%" r="80%">
-      <stop stop-color="#ceb3ff" stop-opacity=".29"/>
-      <stop offset="1" stop-color="#ceb3ff" stop-opacity="0"/>
-    </radialGradient>
-    
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
   <style>
-    
-    .beam { stroke-dasharray: 13 87; animation: route 3.6s linear infinite; }
-    @keyframes route { to { stroke-dashoffset: -100; } }
-    
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    .lines { stroke-dasharray: 9; animation: trace 5s ease-in-out infinite }
+    @keyframes trace { 0%,70%,100% { stroke-dashoffset:0 } 85% { stroke-dashoffset:9 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
   </style>
-  <g clip-path="url(#panel)">
-    <rect x="0" y="0" width="960" height="239" fill="#1a1431" rx="0" />
-    <rect x="0" y="0" width="960" height="239" fill="url(#light)" rx="0" />
-    <text x="31" y="39" fill="#ceb3ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="720" >AGENTIC RETRIEVAL</text><rect x="899" y="18" width="35" height="35" fill="#ffffff" rx="10" opacity=".10"/><path d="M911 41l11 -11m-9 0h9v9" fill="none" stroke="#ceb3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(570 66)"><rect x="0" y="0" width="351" height="126" fill="#13112b" rx="14" stroke="#765ba5" stroke-opacity=".7"/><path d="M24 61Q65 61 105 23Q150 23 195 61H291" fill="none" stroke="#7059a2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 61Q65 61 105 23Q150 23 195 61H291" fill="none" stroke="#ff94dc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="beam" pathLength="100" style="animation-delay:-0.0s"/><path d="M24 61H291" fill="none" stroke="#7059a2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 61H291" fill="none" stroke="#a38cff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="beam" pathLength="100" style="animation-delay:-0.8s"/><path d="M24 61Q65 61 105 99Q150 99 195 61H291" fill="none" stroke="#7059a2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /><path d="M24 61Q65 61 105 99Q150 99 195 61H291" fill="none" stroke="#7be9ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="beam" pathLength="100" style="animation-delay:-1.6s"/><circle cx="24" cy="61" r="6" fill="#1d1840" stroke="#c7b1ff" stroke-width="2"/><circle cx="105" cy="23" r="6" fill="#1d1840" stroke="#c7b1ff" stroke-width="2"/><circle cx="105" cy="61" r="6" fill="#1d1840" stroke="#c7b1ff" stroke-width="2"/><circle cx="105" cy="99" r="6" fill="#1d1840" stroke="#c7b1ff" stroke-width="2"/><circle cx="195" cy="61" r="6" fill="#1d1840" stroke="#c7b1ff" stroke-width="2"/><circle cx="291" cy="61" r="6" fill="#1d1840" stroke="#c7b1ff" stroke-width="2"/><rect x="276" y="42" width="54" height="38" fill="#39245e" rx="8" stroke="#c7b1ff"/><path d="M288 54h26m-26 7h21m-21 7h15" fill="none" stroke="#e5d7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><text x="30" y="110" fill="#f8f9ff" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="47" font-weight="750" letter-spacing="-.9">Agentic Deep Research</text><text x="32" y="146" fill="#c1c8df" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="400" >Hybrid search and evidence checks</text><text x="32" y="167" fill="#c1c8df" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="400" >for cited answers across research papers.</text><text x="32" y="207" fill="#ceb3ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" >PYTHON  /  FAISS  /  OLLAMA</text>
+  <g fill="none" stroke="#808d9a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M21 21l7 7"/>
+    <circle cx="13.5" cy="13.5" r="10"/>
+    <path d="M9 11h9M9 15h6" stroke="#2aad91" class="lines"/>
   </g>
-  <rect x="1" y="1" width="958" height="237" fill="none" rx="21" stroke="#ceb3ff" stroke-opacity=".36"/>
 </svg>

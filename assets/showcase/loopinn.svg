@@ -1,23 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="470" height="233" viewBox="0 0 470 233">
-  <defs>
-    <clipPath id="panel"><rect x="0" y="0" width="470" height="233" rx="22"/></clipPath>
-    <radialGradient id="light" cx="87%" cy="17%" r="80%">
-      <stop stop-color="#a6d7ff" stop-opacity=".29"/>
-      <stop offset="1" stop-color="#a6d7ff" stop-opacity="0"/>
-    </radialGradient>
-    
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
   <style>
-    
-    .selection { animation: select 4s steps(1,end) infinite; }
-    @keyframes select { 33% { transform:translateY(25px); } 66% { transform:translateY(50px); } }
-    
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    .tick { animation: tick 5.5s ease-in-out infinite; stroke-dasharray:16 }
+    @keyframes tick { 0%,70%,100% { stroke-dashoffset:0 } 80%,85% { stroke-dashoffset:16 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
   </style>
-  <g clip-path="url(#panel)">
-    <rect x="0" y="0" width="470" height="233" fill="#151f3b" rx="0" />
-    <rect x="0" y="0" width="470" height="233" fill="url(#light)" rx="0" />
-    <text x="31" y="39" fill="#a6d7ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="720" >MACOS APP  /  SWIFT</text><rect x="409" y="18" width="35" height="35" fill="#ffffff" rx="10" opacity=".10"/><path d="M421 41l11 -11m-9 0h9v9" fill="none" stroke="#a6d7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(36 63)"><rect x="0" y="1" width="374" height="88" fill="#122746" rx="10" stroke="#7bb4ff" stroke-opacity=".68"/><path d="M115 1v88" fill="none" stroke="#41739c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><rect x="16" y="11" width="7" height="7" fill="#ff96b2" rx="3.5" /><rect x="17" y="33" width="76" height="7" fill="#3e648b" rx="3" /><rect x="137" y="14" width="216" height="16" fill="#244a71" rx="4" /><rect x="143" y="17" width="10" height="10" fill="#89eccc" rx="3" /><rect x="163" y="20" width="98" height="4" fill="#bfdcff" rx="2" opacity=".62"/><rect x="29" y="11" width="7" height="7" fill="#ffe1a8" rx="3.5" /><rect x="17" y="48" width="55" height="7" fill="#3e648b" rx="3" /><rect x="137" y="39" width="216" height="16" fill="#244a71" rx="4" /><rect x="143" y="42" width="10" height="10" fill="#afafff" rx="3" /><rect x="163" y="45" width="63" height="4" fill="#bfdcff" rx="2" opacity=".62"/><rect x="42" y="11" width="7" height="7" fill="#80e7d6" rx="3.5" /><rect x="17" y="63" width="64" height="7" fill="#3e648b" rx="3" /><rect x="137" y="64" width="216" height="16" fill="#244a71" rx="4" /><rect x="143" y="67" width="10" height="10" fill="#8ad9ff" rx="3" /><rect x="163" y="70" width="116" height="4" fill="#bfdcff" rx="2" opacity=".62"/><rect x="137" y="14" width="216" height="16" fill="#8ed9ff" rx="4" class="selection" opacity=".35"/></g><text x="30" y="177" fill="#f8f9ff" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="31" font-weight="750" letter-spacing="-.9">Loopinn</text><text x="32" y="202" fill="#c1c8df" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="400" >Offline-first task capture and planning</text><text x="32" y="223" fill="#c1c8df" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="400" >from the macOS menu bar.</text>
+  <g fill="none" stroke="#808d9a" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="5" y="6" width="22" height="22" rx="4"/>
+    <path d="M5 12h22M11 3v6m10-6v6"/>
+    <path class="tick" d="M11 20l3 3 7-7" stroke="#2aad91" stroke-width="2.2"/>
   </g>
-  <rect x="1" y="1" width="468" height="231" fill="none" rx="21" stroke="#a6d7ff" stroke-opacity=".36"/>
 </svg>

@@ -1,38 +1,27 @@
-<div align="center">
-  <img src="./assets/showcase/spectrum.svg" width="100%" alt="Atharav Narang (@Atharav001). I build AI systems and measure whether they actually work. Computer Science at MIT Bengaluru." />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/showcase/intro-dark.svg">
+  <img src="./assets/showcase/intro.svg" width="100%" alt="Atharav Narang. I build and evaluate AI systems. Computer Science at MIT Bengaluru.">
+</picture>
 
-<div align="center">
-  <a href="https://atharav001.vercel.app"><img src="./assets/showcase/portfolio.svg" width="100%" alt="Visit Atharav Narang’s portfolio for case studies, demos, and experiments" /></a>
-</div>
+<a href="https://atharav001.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/showcase/portfolio-dark.svg"><img src="./assets/showcase/portfolio.svg" width="141" align="middle" alt="Visit my portfolio"></picture></a> &nbsp; &nbsp; [LinkedIn](https://linkedin.com/in/atharav-narang-132b74273) &nbsp; · &nbsp; [Email](mailto:atharavnarang05@gmail.com)
 
-<p align="center">
-  <a href="https://atharav001.vercel.app">Portfolio</a> ·
-  <a href="https://linkedin.com/in/atharav-narang-132b74273">LinkedIn</a> ·
-  <a href="mailto:atharavnarang05@gmail.com">Email</a>
-</p>
+### Selected projects
 
-## Selected projects
+<a href="https://github.com/Atharav001/RAG-Agentic-Deep-Research"><img src="./assets/showcase/research.svg" width="26" align="middle" alt=""> &nbsp; <strong>Agentic Deep Research</strong></a> &nbsp; Searches papers and cites the evidence.
 
-<p align="center">
-  <a href="https://github.com/Atharav001/RAG-Agentic-Deep-Research"><img src="./assets/showcase/research.svg" width="100%" alt="Agentic Deep Research. Hybrid search and evidence checks for cited answers across research papers. Python, FAISS, and Ollama." /></a>
-</p>
+<a href="https://github.com/Atharav001/whatsapp-message-notification-router"><img src="./assets/showcase/router.svg" width="26" align="middle" alt=""> &nbsp; <strong>WhatsApp Router</strong></a> &nbsp; Sorts messages into alerts, digests, or silence.
 
-<p align="center">
-  <a href="https://github.com/Atharav001/whatsapp-message-notification-router"><img src="./assets/showcase/router.svg" width="49%" alt="WhatsApp Router. Routes text, photos, and voice messages to notify, digest, or mute. Python." /></a>
-  <a href="https://github.com/Atharav001/Two-Step-Debiased-MultiModal-Pipeline"><img src="./assets/showcase/pipeline.svg" width="49%" alt="Two-Step Multimodal. Separates visual evidence from decisions on damage claims. Python." /></a>
-</p>
+<a href="https://github.com/Atharav001/Two-Step-Debiased-MultiModal-Pipeline"><img src="./assets/showcase/pipeline.svg" width="26" align="middle" alt=""> &nbsp; <strong>Two-Step Multimodal</strong></a> &nbsp; Reviews photos before assessing damage claims.
 
-<p align="center">
-  <a href="https://github.com/Atharav001/CourtSence-tennis-analysis"><img src="./assets/showcase/court.svg" width="49%" alt="CourtSence. Tracks players and the ball, then maps the rally onto a mini court. Python." /></a>
-  <a href="https://github.com/Atharav001/Loopinn"><img src="./assets/showcase/loopinn.svg" width="49%" alt="Loopinn. Offline-first task capture and planning from the macOS menu bar. Swift." /></a>
-</p>
+<a href="https://github.com/Atharav001/CourtSence-tennis-analysis"><img src="./assets/showcase/court.svg" width="26" align="middle" alt=""> &nbsp; <strong>CourtSence</strong></a> &nbsp; Tracks players and ball paths in tennis footage.
 
-[View all repositories](https://github.com/Atharav001?tab=repositories)
+<a href="https://github.com/Atharav001/Loopinn"><img src="./assets/showcase/loopinn.svg" width="26" align="middle" alt=""> &nbsp; <strong>Loopinn</strong></a> &nbsp; Plans tasks offline from the macOS menu bar.
 
-## Contribution activity
+[All repositories ↗](https://github.com/Atharav001?tab=repositories)
+
+### Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atharav001/Atharav001/contribution-snake-assets/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Atharav001/Atharav001/contribution-snake-assets/snake.svg" width="100%" alt="Animated snake eating squares from Atharav’s GitHub contribution calendar" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atharav001/Atharav001/contribution-snake-assets/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Atharav001/Atharav001/contribution-snake-assets/snake.svg" width="100%" alt="A snake climbs ladders across my GitHub contribution calendar.">
 </picture>
